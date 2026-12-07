@@ -1,13 +1,13 @@
 # Product backlog
 
-Approved scope; 48 stories, 12 sprints, eight development groups. Governance: [#1](https://github.com/medevacvii/ColosseumV3/issues/1). All stories unstarted; order follows dependencies. No implementation approval yet.
+Approved scope; 48 stories, 12 sprints, eight development groups. Governance: [#1](https://github.com/medevacvii/ColosseumV3/issues/1). All stories unstarted; order follows dependencies. S01 scope approved for Dec 7–19; later sprints not authorized.
 
 ## [AI-01] Development environment and TDD foundation — [#2](https://github.com/medevacvii/ColosseumV3/issues/2)
 
 Parent tracking: #1
-Dependency: None. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
+Dependency: None. Status: scope approved; implementation not started. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S01 — Nov 30–Dec 13 2026
+## S01 — Dec 7–19 2026
 - [ ] S01-01: As a developer, I want an isolated Python/PyTorch environment
   - Acceptance/TDD: clean checkout installs pinned dependencies and verifies interpreter.
 - [ ] S01-02: As a developer, I want automated TDD
@@ -213,3 +213,8 @@ Dependency: #8 must be accepted before this group starts. Status: not started; i
 - [ ] All stories and sprint reviews accepted explicitly by product owner.
 - [ ] Actual tests, documentation, AI log and commit/PR evidence recorded.
 Use Refs #N until entire group accepted. No unrelated Unreal assets.
+
+## Schedule change
+S01 scope approved by product owner on 2026-12-06. Revised execution window: December 7–19, 2026; no implementation on Sunday December 6 or 13. Holiday pause December 21–January 3. Later sprint dates are original provisional targets requiring replanning before S02; no later sprint authorized.
+
+Approved scope: Python/PyTorch environment, PyCharm, pytest/TDD, modular AI-model directory structure, Git commit template and verified automatic issue references, AI-use logging and development acceptance. First guided story S01-01, one small step at a time. All story completion and sprint review gates remain pending.

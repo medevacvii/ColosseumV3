@@ -7,7 +7,7 @@ As a developer, I want an isolated Python/PyTorch environment
 
 Expected evidence: clean checkout installs pinned dependencies and verifies interpreter.
 
-- [ ] Scope approved
+- [x] Scope approved
 - [ ] Test/experiment evidence recorded
 - [ ] Demo and owner acceptance recorded
 
@@ -16,7 +16,7 @@ As a developer, I want automated TDD
 
 Expected evidence: show observed failing test, passing implementation and regression run.
 
-- [ ] Scope approved
+- [x] Scope approved
 - [ ] Test/experiment evidence recorded
 - [ ] Demo and owner acceptance recorded
 
@@ -25,7 +25,7 @@ As a developer, I want independent modules
 
 Expected evidence: document interfaces, responsibilities and actual patterns.
 
-- [ ] Scope approved
+- [x] Scope approved
 - [ ] Test/experiment evidence recorded
 - [ ] Demo and owner acceptance recorded
 
@@ -34,7 +34,7 @@ As product owner, I want traceable development
 
 Expected evidence: establish AI log and progress records with review gates.
 
-- [ ] Scope approved
+- [x] Scope approved
 - [ ] Test/experiment evidence recorded
 - [ ] Demo and owner acceptance recorded
 
@@ -433,3 +433,8 @@ Expected evidence: VR/non-VR supported smoke tests and observation-to-memory dem
 - [ ] Scope approved
 - [ ] Test/experiment evidence recorded
 - [ ] Demo and owner acceptance recorded
+
+## First guided step — S01-01
+On or after Dec 7, open PowerShell in the local ColosseumV3 repository. Run `git status --short --branch`, `git remote -v`, `git rev-parse --show-toplevel`, and `py -0p` (or `python --version` if launcher unavailable). Review output before changing branch or installing dependencies. Do not stage or modify assets. No tests or implementation performed yet.
+
+S01 scope approved by product owner on 2026-12-06. Revised execution window: December 7–19, 2026; no implementation on Sunday December 6 or 13. Holiday pause December 21–January 3. Later sprint dates are original provisional targets requiring replanning before S02; no later sprint authorized.

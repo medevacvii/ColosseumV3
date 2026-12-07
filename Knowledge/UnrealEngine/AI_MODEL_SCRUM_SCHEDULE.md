@@ -1,6 +1,6 @@
 # Gladiator AI Model — Scrum Development Schedule
 
-Status: Proposed roadmap; all sprints pending. Created 2026-11-23.
+Status: S01 scope approved; implementation not started; later sprints pending. Created 2026-11-23.
 Branch: AI-model (from albert). Target: 2026-11-30 through 2027-05-30.
 12 two-week active sprints; pause December 21–January 3. Dates are estimates, not commitments. Sundays are reserved for rest; finish reviews by Saturday.
 
@@ -11,7 +11,7 @@ Create context-aware gladiators that recognize actors, decide whether and with w
 
 | ID | Dates | Sprint goal and tasks | Acceptance / visible demo |
 |---|---|---|---|
-| S01 | Nov 30–Dec 13 | Python environment, pinned dependencies, pytest, Git workflow, reproducible seeds, architecture decision records | Clean checkout can run tests; demonstrate red-green-refactor on one function |
+| S01 | Dec 7–19, 2026 | Python environment, pinned dependencies, pytest, Git workflow, reproducible seeds, architecture decision records | Clean checkout can run tests; demonstrate red-green-refactor on one function |
 | S02 | Dec 14–Jan 10 (holiday pause) | Actor identity, role/rank, relationship, conversation capability, health, power (define semantics), attack, defense, distance, alive/activity; own vs other fields; known masks, confidence and age; versioned schema | Test validation, normalization, unknown vs zero, actor ID stability, self vs other isolation; print feature vector |
 | S03 | Jan 11–24 | Deterministic omniscient baseline; legal action masks; Talk, Attack, Defend, Retreat, Ignore; select one target among eligible actors; debug-only exact opponent provider | Demo a single encounter; dead/out-of-range actors cannot be conversed with; deterministic ties; no legal action yields safe fallback |
 | S04 | Jan 25–Feb 7 | Seeded synthetic encounter generator; policy labels; balanced scenarios, conflicting evidence, unknown features; grouped train/validation/test splits by encounter/actor archetype and scenarios | Dataset manifest, schema and distribution report; no overlap across splits; regenerate with same seed; label checks |
@@ -62,3 +62,11 @@ Sprint ID / goal / capacity / story ID / priority / estimate / owner / acceptanc
 
 ## First story (S01-01)
 As a developer, I want a repeatable Python test environment so that every teammate can verify changes. Acceptance: documented setup, clean environment, one failing test first, implementation makes it pass, full suite passes, and a short console demonstration. No Unreal assets modified.
+
+## S01 scope approval — 2026-12-06
+
+S01 scope approved by product owner on 2026-12-06. Revised execution window: December 7–19, 2026; no implementation on Sunday December 6 or 13. Holiday pause December 21–January 3. Later sprint dates are original provisional targets requiring replanning before S02; no later sprint authorized.
+
+Approved scope: Python/PyTorch environment, PyCharm, pytest/TDD, modular AI-model directory structure, Git commit template and verified automatic issue references, AI-use logging and development acceptance. First guided story S01-01, one small step at a time. All story completion and sprint review gates remain pending.
+
+Revised S01 sequence: Dec 7 Git/Python; Dec 8–9 PyCharm/venv; Dec 10 PyTorch; Dec 11–12 pytest; Dec 14–15 TDD; Dec 16–17 architecture; Dec 18 Git/documentation; Dec 19 demonstration/review/retrospective. S02 dates overlap the revised S01 and are not executable until replanned and approved.
