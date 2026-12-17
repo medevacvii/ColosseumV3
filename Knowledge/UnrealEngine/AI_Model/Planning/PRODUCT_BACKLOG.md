@@ -1,17 +1,17 @@
 # Product backlog
 
-Approved scope; 48 stories, 12 sprints, eight development groups. Governance: [#1](https://github.com/medevacvii/ColosseumV3/issues/1). All stories unstarted; order follows dependencies. S01 scope approved for Dec 7–19; later sprints not authorized.
+Approved scope; 48 stories, 12 sprints, eight development groups. Governance: [#1](https://github.com/medevacvii/ColosseumV3/issues/1). S01-01 in progress; remaining stories unstarted; order follows dependencies. S01 scope approved for Dec 7–19; later sprints not authorized.
 
 ## [AI-01] Development environment and TDD foundation — [#2](https://github.com/medevacvii/ColosseumV3/issues/2)
 
 Parent tracking: #1
-Dependency: None. Status: scope approved; implementation not started. Sundays off; holiday pause Dec 21–Jan 3.
+Dependency: None. Status: scope approved; S01-01 in progress. Sundays off; holiday pause Dec 21–Jan 3.
 
 ## S01 — Dec 7–19 2026
 - [ ] S01-01: As a developer, I want an isolated Python/PyTorch environment
-  - Acceptance/TDD: clean checkout installs pinned dependencies and verifies interpreter.
+  - Acceptance: documented isolated Python/PyTorch setup; clean checkout installs pinned dependencies, verifies interpreter and demonstrates environment smoke tests.
 - [ ] S01-02: As a developer, I want automated TDD
-  - Acceptance/TDD: show observed failing test, passing implementation and regression run.
+  - Acceptance/TDD: configure pytest; show observed RED (failing test), GREEN (passing implementation), REFACTOR and regression run.
 - [ ] S01-03: As a developer, I want independent modules
   - Acceptance/TDD: document interfaces, responsibilities and actual patterns.
 - [ ] S01-04: As product owner, I want traceable development
@@ -28,7 +28,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #2 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S02 — Dec 14 2026–Jan 10 2027; pause Dec 21–Jan 3
+## S02 — Jan 4–17 2027
 - [ ] S02-01: As a gladiator, I want actor recognition
   - Acceptance/TDD: stable IDs; role, rank and relationship distinct.
 - [ ] S02-02: As a gladiator, I want combat stats
@@ -39,7 +39,7 @@ Dependency: #2 must be accepted before this group starts. Status: not started; i
   - Acceptance/TDD: version schema; unknown differs from zero; confidence and age validated.
 - [ ] Record observed RED/GREEN/REFACTOR where applicable; review and demonstration accepted.
 
-## S03 — Jan 11–24 2027
+## S03 — Jan 18–31 2027
 - [ ] S03-01: As a gladiator, I want conversation eligibility
   - Acceptance/TDD: reject dead or out-of-range participants.
 - [ ] S03-02: As a gladiator, I want combat policy
@@ -60,7 +60,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #3 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S04 — Jan 25–Feb 7 2027
+## S04 — Feb 1–14 2027
 - [ ] S04-01: As developer, I want synthetic actors
   - Acceptance/TDD: valid ranges and deterministic seeds.
 - [ ] S04-02: As developer, I want diverse encounters
@@ -81,7 +81,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #4 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S05 — Feb 8–21 2027
+## S05 — Feb 15–28 2027
 - [ ] S05-01: As developer, I want a small MLP
   - Acceptance/TDD: test input/output tensor shapes.
 - [ ] S05-02: As learner, I want activation/loss rationale
@@ -92,7 +92,7 @@ Dependency: #4 must be accepted before this group starts. Status: not started; i
   - Acceptance/TDD: test masking and held-out predictions.
 - [ ] Record observed RED/GREEN/REFACTOR where applicable; review and demonstration accepted.
 
-## S06 — Feb 22–Mar 7 2027
+## S06 — Mar 1–14 2027
 - [ ] S06-01: As researcher, I want metrics
   - Acceptance/TDD: confusion matrix, macro F1 and per-action recall verified against examples.
 - [ ] S06-02: As developer, I want learning curves
@@ -113,7 +113,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #5 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S07 — Mar 8–21 2027
+## S07 — Mar 15–28 2027
 - [ ] S07-01: As developer, I want ONNX export
   - Acceptance/TDD: validate opset and versioned schema.
 - [ ] S07-02: As developer, I want inference parity
@@ -124,7 +124,7 @@ Dependency: #5 must be accepted before this group starts. Status: not started; i
   - Acceptance/TDD: invalid model and input fail safely.
 - [ ] Record observed RED/GREEN/REFACTOR where applicable; review and demonstration accepted.
 
-## S08 — Mar 22–Apr 4 2027
+## S08 — Mar 29–Apr 11 2027
 - [ ] S08-01: As Blueprint developer, I want facade
   - Acceptance/TDD: request and receive decision.
 - [ ] S08-02: As gladiator, I want context components
@@ -145,7 +145,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #6 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S09 — Apr 5–18 2027
+## S09 — Apr 12–25 2027
 - [ ] S09-01: As gladiator, I want observations
   - Acceptance/TDD: no new visual data when unobserved.
 - [ ] S09-02: As gladiator, I want estimated stats
@@ -156,7 +156,7 @@ Dependency: #6 must be accepted before this group starts. Status: not started; i
   - Acceptance/TDD: train on perceived features; hidden-stat changes alone cannot change deterministic inference.
 - [ ] Record observed RED/GREEN/REFACTOR where applicable; review and demonstration accepted.
 
-## S10 — Apr 19–May 2 2027
+## S10 — Apr 26–May 9 2027
 - [ ] S10-01: As gladiator, I want recognition
   - Acceptance/TDD: stable actor ID retrieval.
 - [ ] S10-02: As gladiator, I want relationship memory
@@ -177,7 +177,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #7 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S11 — May 3–16 2027
+## S11 — May 10–23 2027
 - [ ] S11-01: As gladiator, I want multiple candidates
   - Acceptance/TDD: exclude ineligible partners.
 - [ ] S11-02: As gladiator, I want status-sensitive behavior
@@ -198,7 +198,7 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 Parent tracking: #1
 Dependency: #8 must be accepted before this group starts. Status: not started; individual sprint scope requires approval. Sundays off; holiday pause Dec 21–Jan 3.
 
-## S12 — May 17–30 2027
+## S12 — May 24–Jun 6 2027
 - [ ] S12-01: As developer, I want end-to-end regression
   - Acceptance/TDD: Python/Unreal tests, save/load and fallback pass.
 - [ ] S12-02: As player, I want responsiveness
@@ -218,3 +218,22 @@ Use Refs #N until entire group accepted. No unrelated Unreal assets.
 S01 scope approved by product owner on 2026-12-06. Revised execution window: December 7–19, 2026; no implementation on Sunday December 6 or 13. Holiday pause December 21–January 3. Later sprint dates are original provisional targets requiring replanning before S02; no later sprint authorized.
 
 Approved scope: Python/PyTorch environment, PyCharm, pytest/TDD, modular AI-model directory structure, Git commit template and verified automatic issue references, AI-use logging and development acceptance. First guided story S01-01, one small step at a time. All story completion and sprint review gates remain pending.
+
+## Replanning approval — 2026-12-16
+
+The product owner approved the revised roadmap through
+June 6, 2027. These dates supersede the previous
+provisional schedule and resolve the S01/S02 overlap.
+
+Sundays remain rest days. The Dec 21–Jan 3 holiday
+break is preserved.
+
+S01-01 owns environment reproducibility and clean-checkout
+verification. S01-02 owns the automated pytest and
+RED/GREEN/REFACTOR demonstration.
+
+Dependencies, all 48 stories and explicit acceptance
+requirements remain unchanged. Later sprints require
+separate authorization.
+
+Refs #1, Refs #2.

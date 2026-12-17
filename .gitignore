@@ -22,3 +22,29 @@ Saved/
 # OS junk
 Thumbs.db
 .DS_Store
+
+# PyCharm
+.idea/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Python testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python analysis tools
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example

@@ -5,7 +5,7 @@ Each story is a small guided session, not a fixed daily commitment. Work only af
 ## S01-01 — #2
 As a developer, I want an isolated Python/PyTorch environment
 
-Expected evidence: clean checkout installs pinned dependencies and verifies interpreter.
+Expected evidence: documented isolated Python/PyTorch setup; clean checkout installs pinned dependencies, verifies interpreter and demonstrates environment smoke tests.
 
 - [x] Scope approved
 - [ ] Test/experiment evidence recorded
@@ -14,7 +14,7 @@ Expected evidence: clean checkout installs pinned dependencies and verifies inte
 ## S01-02 — #2
 As a developer, I want automated TDD
 
-Expected evidence: show observed failing test, passing implementation and regression run.
+Expected evidence: configure pytest; show observed RED (failing test), GREEN (passing implementation), REFACTOR and regression run.
 
 - [x] Scope approved
 - [ ] Test/experiment evidence recorded
@@ -438,3 +438,19 @@ Expected evidence: VR/non-VR supported smoke tests and observation-to-memory dem
 On or after Dec 7, open PowerShell in the local ColosseumV3 repository. Run `git status --short --branch`, `git remote -v`, `git rev-parse --show-toplevel`, and `py -0p` (or `python --version` if launcher unavailable). Review output before changing branch or installing dependencies. Do not stage or modify assets. No tests or implementation performed yet.
 
 S01 scope approved by product owner on 2026-12-06. Revised execution window: December 7–19, 2026; no implementation on Sunday December 6 or 13. Holiday pause December 21–January 3. Later sprint dates are original provisional targets requiring replanning before S02; no later sprint authorized.
+
+## Current guided session — 2026-12-16
+
+S01-01 is in progress. 22 passing environment checks
+have been recorded.
+
+Evidence: AI-model/docs/evidence/S01-01-ENVIRONMENT.md
+
+Pending: clean-checkout installation, signed commit,
+GitHub synchronization and explicit owner acceptance.
+
+S01-02 through S01-04 have approved sprint scope
+but implementation has not started.
+
+The revised roadmap was approved on 2026-12-16.
+See the updated GitHub issue and sprint index.
